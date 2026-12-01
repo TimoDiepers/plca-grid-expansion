@@ -6,3 +6,5 @@ lead;13900;kilogram
 bronze;3200;kilogram
 polypropylene;1900;kilogram
 excavation;864;cubic meter
+waste_polyethylene;-1900;kilogram
+waste_oil;-3200;kilogram

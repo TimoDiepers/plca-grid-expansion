@@ -12,3 +12,5 @@ steel_lowalloyed;67165;kilogram
 steel_hot_rolled;7500;kilogram
 steel_sheet;38073;kilogram
 transformer_oil;48000;kilogram
+waste_polyethylene;-188.0;kilogram
+waste_oil;-48000.0;kilogram

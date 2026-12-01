@@ -1,82 +1,91 @@
 source,target,value
-cables,grid status quo,22.81084476786121
-overhead lines,grid status quo,33.11946680337283
-substations,grid status quo,1.1902871848455232
-switchgears,grid status quo,0.9765790133518312
-transformers,grid status quo,3.602808733241701
-aluminum,cables,14.722362162371388
-copper,cables,2.6807416716263197
-iron & steel,cables,0.4985922752888746
-other materials,cables,0.3883319081950702
-plastics,cables,4.520816750379559
-aluminum,overhead lines,16.56092674382811
-concrete,overhead lines,2.643481215931365
-copper,overhead lines,1.3679146229292034
-iron & steel,overhead lines,11.960192198635376
+cables,grid status quo,27.821427301301544
+overhead lines,grid status quo,33.54135949022612
+substations,grid status quo,1.2096014240427315
+switchgears,grid status quo,6.2499773909087235
+transformers,grid status quo,4.381258935432741
+aluminum,cables,14.722362162371383
+copper,cables,2.680741671626322
+end-of-life,cables,5.010582533440334
+iron & steel,cables,0.49859227528887434
+other materials,cables,0.3883319081950701
+plastics,cables,4.52081675037956
+aluminum,overhead lines,16.56092674382812
+concrete,overhead lines,2.6434812159313656
+copper,overhead lines,1.367914622929203
+end-of-life,overhead lines,0.42189268685327524
+iron & steel,overhead lines,11.960192198635385
 other materials,overhead lines,0.5795345222560656
-plastics,overhead lines,0.007417499792711449
-concrete,substations,0.1983978781655363
-iron & steel,substations,0.9918893066799868
-SF6,switchgears,0.5104115346769648
-aluminum,switchgears,0.3429585784686976
-copper,switchgears,0.04402503093281272
-iron & steel,switchgears,0.04291867278130111
-other materials,switchgears,0.03626519649205508
-aluminum,transformers,0.7705950380216203
-copper,transformers,0.485717771026634
-iron & steel,transformers,1.7906042965641336
-other materials,transformers,0.5558916276293135
-SF6,aluminum,0.0012965613138299524
+plastics,overhead lines,0.007417499792711459
+SF6,substations,1.5868582725524901e-09
+concrete,substations,0.19839787816553633
+end-of-life,substations,0.019314237610350414
+iron & steel,substations,0.9918893066799864
+SF6,switchgears,5.755811764735412
+aluminum,switchgears,0.3429585784686977
+copper,switchgears,0.04402503093281275
+end-of-life,switchgears,0.02799814749844529
+iron & steel,switchgears,0.04291867278130106
+other materials,switchgears,0.036265196492055105
+SF6,transformers,1.674099922180176e-08
+aluminum,transformers,0.7705950380216198
+copper,transformers,0.48571777102663405
+end-of-life,transformers,0.7784501854500415
+iron & steel,transformers,1.7906042965641331
+other materials,transformers,0.5558916276293141
+SF6,aluminum,0.0012965613138299522
 aluminum (process emissions),aluminum,4.644014639678459
-clinker,aluminum,0.07282202543737729
-coal,aluminum,2.7053920924909836
+clinker,aluminum,0.07282202543737726
+coal,aluminum,2.705392092490983
 electricity,aluminum,15.85489745197012
-heat,aluminum,5.498786634643431
-iron & steel (process emissions),aluminum,0.19832405654186333
+heat,aluminum,5.498786634643429
+iron & steel (process emissions),aluminum,0.1983240565418633
 other processes,aluminum,0.8623849637849949
 transport,aluminum,2.558925472127681
-SF6,concrete,1.2626363678528087e-05
-aluminum (process emissions),concrete,0.005191380577863405
+SF6,concrete,1.2626363678528086e-05
+aluminum (process emissions),concrete,0.0051913805778634045
 clinker,concrete,1.8960942357753796
-coal,concrete,0.09091097092262321
+coal,concrete,0.09091097092262324
 electricity,concrete,0.2960198452517164
 heat,concrete,0.05878347745633857
 iron & steel (process emissions),concrete,0.025931460324539638
-other processes,concrete,0.13138994460720194
-transport,concrete,0.3316841136634795
-SF6,copper,0.00022177263263992446
+other processes,concrete,0.13138994460720188
+transport,concrete,0.33168411366347944
+SF6,copper,0.00022177263263992443
 aluminum (process emissions),copper,0.02365312992068397
 clinker,copper,0.15357847875354352
-coal,copper,0.20176066171507231
+coal,copper,0.2017606617150723
 electricity,copper,2.1666260458819644
 heat,copper,0.44186714176980896
-iron & steel (process emissions),copper,0.08492761620120366
-other processes,copper,0.8246567624441684
+iron & steel (process emissions),copper,0.08492761620120368
+other processes,copper,0.8246567624441685
 transport,copper,0.6811074472277484
-SF6,iron & steel,6.131026052384313e-05
+SF6,iron & steel,6.131026052384312e-05
 aluminum (process emissions),iron & steel,0.006308438830312654
 clinker,iron & steel,0.2286741202136059
-coal,iron & steel,2.571040460455716
+coal,iron & steel,2.5710404604557167
 electricity,iron & steel,1.754544327495531
 heat,iron & steel,0.4079345827613801
-iron & steel (process emissions),iron & steel,7.932717612131291
-other processes,iron & steel,0.8361027466309985
+iron & steel (process emissions),iron & steel,7.932717612131292
+other processes,iron & steel,0.8361027466309986
 transport,iron & steel,1.54681269004475
 SF6,other materials,0.4897191746125623
-aluminum (process emissions),other materials,0.0036538442504393124
+aluminum (process emissions),other materials,0.003653844250439314
 clinker,other materials,0.02659379433468745
-coal,other materials,0.05914327354933248
+coal,other materials,0.059143273549332485
 electricity,other materials,0.5301697945833506
-heat,other materials,0.265902768714815
+heat,other materials,0.2659027687148151
 iron & steel (process emissions),other materials,0.03178363260455045
 other processes,other materials,0.4120756319133526
 transport,other materials,0.2572539494747582
-SF6,plastics,5.56429162386902e-05
+SF6,plastics,5.5642916238690204e-05
 aluminum (process emissions),plastics,0.006891933430691642
-clinker,plastics,0.027832746397400653
+clinker,plastics,0.02783274639740066
 coal,plastics,0.21087680120453361
-electricity,plastics,1.1916073840957773
-heat,plastics,0.1615137603821981
-iron & steel (process emissions),plastics,0.06867540707129483
+electricity,plastics,1.1916073840957775
+heat,plastics,0.16151376038219817
+iron & steel (process emissions),plastics,0.06867540707129484
 other processes,plastics,2.605654461908328
 transport,plastics,0.2551260397733148
+SF6,SF6,5.2454002483863045
+waste treatment,end-of-life,6.258237790852448

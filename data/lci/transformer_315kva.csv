@@ -6,3 +6,4 @@ porcelain;11;kilogram
 steel_lowalloyed;533;kilogram
 steel_unalloyed;324;kilogram
 transformer_oil;340;kilogram
+waste_oil;-340.0;kilogram

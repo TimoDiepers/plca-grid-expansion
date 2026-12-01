@@ -7,3 +7,5 @@ aluminium_wrought_alloy;8238;kilogram
 cement_unspecified;65;kilogram
 glass_tube_borosilicate;1380;kilogram
 transformer_oil;131;kilogram
+waste_concrete;-184800;kilogram
+waste_oil;-131;kilogram

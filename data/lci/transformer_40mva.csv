@@ -13,3 +13,5 @@ steel_hot_rolled;7600;kilogram
 steel_sheet;8258;kilogram
 transformer_oil;15500;kilogram
 epoxy;6;kilogram
+waste_polyethylene;-6.0;kilogram
+waste_oil;-15500.0;kilogram

@@ -5,3 +5,4 @@ porcelain;810;kilogram
 steel_lowalloyed;818;kilogram
 transformer_oil;0.7;kilogram
 softwood;0.38;cubic meters
+waste_oil;-0.7;kilogram

@@ -1,3 +1,4 @@
 input;amount;unit
 concrete;0.68863636;cubic meter
 steel_unalloyed;397;kilogram
+waste_concrete;-1515.0;kilogram

@@ -1,0 +1,7 @@
+scenario,sampling,deterministic_Mt,mean_Mt,sd_Mt,cv_pct,p2_5_Mt,p97_5_Mt
+NPi,independent,27.553,27.383,0.356,1.299,26.68,28.099
+NPi,correlated,27.553,27.376,1.806,6.598,23.984,31.013
+PkBudg1000,independent,25.726,25.569,0.324,1.266,24.953,26.229
+PkBudg1000,correlated,25.726,25.608,1.634,6.381,22.561,28.929
+PkBudg650,independent,24.539,24.394,0.311,1.273,23.793,25.019
+PkBudg650,correlated,24.539,24.365,1.523,6.252,21.512,27.346

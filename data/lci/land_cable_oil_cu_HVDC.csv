@@ -6,3 +6,5 @@ lead;14200;kilogram
 steel_unalloyed;3400;kilogram
 polyethylene;2600;kilogram
 excavation;864;cubic meter
+waste_polyethylene;-2600;kilogram
+waste_oil;-3900;kilogram
