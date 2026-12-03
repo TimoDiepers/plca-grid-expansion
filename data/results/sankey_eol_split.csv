@@ -1,0 +1,10 @@
+component,waste,value
+cables,mineral oil,0.036390804654185885
+cables,polyethylene,4.974191728786149
+overhead lines,concrete,0.25677503436456867
+overhead lines,mineral oil,0.15211672673888502
+overhead lines,polyethylene,0.01300092574982155
+substations,concrete,0.019314237610350435
+switchgears,polyethylene,0.0279981474984453
+transformers,mineral oil,0.777903831215823
+transformers,polyethylene,0.0005463542342172479

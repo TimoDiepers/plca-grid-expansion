@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Fig. 3 Sankey (port of https://observablehq.com/@timo-diepers-ws/sankey-grid-status-quo-de)",
   "scripts": {
-    "build": "node sankey.mjs ../data/results/sankey_data.csv ../figs/Fig3_sankey.svg"
+    "build": "node sankey.mjs ../data/results/sankey_data.csv ../figs/Fig3_sankey.svg ../data/results/sankey_eol_split.csv"
   },
   "dependencies": {
     "d3": "^7",
