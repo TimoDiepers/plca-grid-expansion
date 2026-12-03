@@ -69,7 +69,10 @@ link.append("linearGradient")
   .attr("x1", d => d.source.x1).attr("x2", d => d.target.x0)
   .call(g => g.append("stop").attr("offset", "0%").attr("stop-color", d => color(d.source)))
   .call(g => g.append("stop").attr("offset", "100%").attr("stop-color", d => color(d.target)));
-link.append("path").attr("d", d3.sankeyLinkHorizontal())
+// exactly horizontal links have a zero-height bounding box, which some renderers (LibreOffice, Word)
+// skip when stroked with a gradient: shift their end by 1 px
+const linkPath = d => d3.sankeyLinkHorizontal()({ ...d, y1: Math.abs(d.y0 - d.y1) < 1 ? d.y1 + 1 : d.y1 });
+link.append("path").attr("d", linkPath)
   .attr("stroke", d => `url(#${d.uid})`).attr("stroke-width", d => Math.max(1, d.width));
 
 svg.append("g").attr("stroke", "#000").attr("stroke-width", 2)
